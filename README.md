@@ -17,6 +17,14 @@ A lightweight app for fast, iterative visual exploration with AI-generated image
 - Python 3.11+
 - An OpenAI-compatible API provider (OpenAI, local models, etc.)
 
+## Intent-Driven Development
+
+This project is primarily an experiment with intent-driven software development (IDSD) practices. IDSD differs from spec-driven development (SDD) in focus and level of detail. Where SDD attempts to control the AI with technical detail, IDSD attempts to guide the AI with the most important objectives and lets the AI fill in the gaps.
+
+This project started as an intent file (`docs/intent/INTENT.md`) and an Excalidraw wireframe (`docs/wireframes/main.svg`). I then exctracted a `DESIGN.md` file from my personal website (codysandahl.com) and created a mockup of the interface (`docs/wireframes/main.html`). With these artifacts in hand, I unleashed Claude Code to implement the project.
+
+This version was created by Claude Sonnet 5, but I also implemented the entire project with my local AI via Qwen 3.6 35B-A3B. The local version worked perfectly well, but this version is nicer so I'm going to share this one!
+
 ## Setup
 
 ### 1. Backend
