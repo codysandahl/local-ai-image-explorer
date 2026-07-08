@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: theme("colors.surface");
+  color: theme("colors.primary");
+  font-family: theme("fontFamily.body");
+}
+
+@layer components {
+  .btn-ghost {
+    background: transparent;
+    color: theme("colors.primary");
+    border: 1px solid theme("colors.primary");
+    font-family: theme("fontFamily.body");
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: theme("spacing.xs") theme("spacing.md");
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .btn-ghost:hover,
+  .btn-ghost.is-active {
+    background: theme("colors.primary");
+    color: theme("colors.neutral");
+  }
+
+  .btn-ghost:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
