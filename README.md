@@ -27,11 +27,8 @@ This project uses a dedicated virtual environment at `src/backend/.venv` — alw
 # Make the venv (first time setup only)
 cd src/backend
 python3 -m venv .venv
-```
-
-```bash
-cd src/backend
-./.venv/bin/pip install -r requirements.txt
+source ./.venv/bin/activate
+pip install -r requirements.txt
 
 # Create .env file
 cp ../../.env.example ../../.env
@@ -50,7 +47,8 @@ npm install
 Terminal 1 — Backend:
 ```bash
 cd src/backend
-./.venv/bin/python -m uvicorn main:app --reload --host 0.0.0.0 --port 8011
+source ./.venv/bin/activate
+uvicorn main:app --reload --host 0.0.0.0 --port 8011
 ```
 
 Terminal 2 — Frontend (either shell):
